@@ -12,3 +12,10 @@ dev3_0.001.log within 3000: recursive - claude: -1.3 [-5.1,+2.1] laws 2 up 3 dow
 dev3_0.001.log within 3000: one-gen - given: +0.4 [-1.7,+3.0] laws 2 up 2 down p 1
 dev3_0.001.log within 400: given - random order: +7.6 [+3.0,+12.7] laws 15 up 2 down p 0.00235
 dev3_0.001.log within 200: given - random order: -17.7 [-25.3,-10.5] laws 3 up 23 down p 8.8e-05
+dev3_0.01.log within 3000: recursive - given: -0.4 [-2.1,+0.8] laws 1 up 2 down p 1
+dev3_0.01.log within 3000: recursive - given+all work: -0.4 [-1.7,+0.8] laws 1 up 2 down p 1
+dev3_0.01.log within 3000: recursive - no-reuse: -0.4 [-1.7,+0.8] laws 1 up 2 down p 1
+dev3_0.01.log within 3000: recursive - claude: +0.0 [-2.1,+2.1] laws 3 up 3 down p 1
+dev3_0.01.log within 3000: one-gen - given: -0.4 [-1.3,+0.0] laws 0 up 1 down p 1
+dev3_0.01.log within 400: given - random order: +8.9 [+3.4,+14.8] laws 17 up 5 down p 0.0169
+dev3_0.01.log within 200: given - random order: -13.5 [-20.7,-6.8] laws 4 up 21 down p 0.000911
