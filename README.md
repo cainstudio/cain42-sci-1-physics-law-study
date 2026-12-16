@@ -19,7 +19,7 @@ Claude fixed this, doubled the points per fit from 16 to 32, and reran the same 
 | Plus own tools, three generations, recursive | 75.5% | 78.5% | 75.1% | 67.9% |
 | Plus 8 tools written by Claude | 76.4% | 81.0% | 76.4% | 67.9% |
 
-- **Building experiments: no reliable gain.** Own tools minus given tools is +2.5 points [0.0, +6.3] without error (two laws) +0.8 [-2.1, +4.2] with 0.1% error, and **-0.4 [-2.1, +0.8] with 1% error**.
+- **Building experiments: no reliable gain.** Own tools minus given tools is +2.5 points [0.0, +6.3] without error (two laws), +0.8 [-2.1, +4.2] with 0.1% error, and **-0.4 [-2.1, +0.8] with 1% error**.
 - **Recursion: no gain without error.** It scored the same as no reuse. With 0.1% error it beat no reuse by 5.9 points, but only because the no-reuse version fell below the given tools: some of its inventions did harm.
 - **Choosing experiments: it depends on the budget.** Within 400 measurements, the learned order beat random by 8.9, 7.6 and 8.9 points at the three error levels. Within 200 it was not clearly better without error (+5.5 [-2.5, +13.9]) and was **17.7 and 13.5 points worse** with 0.1% and 1% error. Given plenty of measurements, random order does as well at the two lower error levels; at 1% it solved 64.6% against 68.4%. These runs do not charge for practice.
 
@@ -87,7 +87,7 @@ Needs Linux, `g++` and Python 3. No network.
 bash verify.sh
 ```
 
-This checks the file hashes, rebuilds screens 6 and 8, reruns them and compares every line with the published logs. It takes several minutes. `python3 dev/pair6.py` and `python3 dev/pair8.py` recompute the comparisons.
+This checks the file hashes, rebuilds and reruns screens 6 and 8 and the corrected run with 1% error, and compares every line with the published logs. The corrected runs with no error and 0.1% error are not rerun; from the repository folder, use `correction/sci1.cpp` with `dev 3 300 0` or `dev 3 300 0.001`. It takes several minutes. `python3 dev/pair6.py` and `python3 dev/pair8.py` recompute the comparisons.
 
 ## Next
 Noisy measurements, then one final test with a plan published first, on laws from other sciences that were never used in development.
