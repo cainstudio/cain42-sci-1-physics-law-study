@@ -4,7 +4,28 @@ AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED
 
 **Development study, 16 December 2026. The plan was not published beforehand, and no final test on untouched laws has been run.** Internal work by the CAIN-42 program and its AI agents.
 
-## Result
+## CORRECTION, 16 December 2026: the gains below are overstated
+**A flaw in the engine held back the given experiments.** When it split a law into a sum, it fitted each piece with a multiplier but no constant, so many sums could not be solved. Some of the experiments the engine "built" were making up for this omission. Claude wrote the flaw, and found it while adding measurement errors. The original figures still reproduce, but they should not be used as evidence of the size of the gain.
+
+Claude fixed this, doubled the points per fit from 16 to 32, and reran the same 79 laws with three seeds, with no measurement error and with a 0.1% error. Percent solved within 3,000 measurements:
+
+| Tools | As first published | Corrected, no error | Corrected, 0.1% error |
+|---|---|---|---|
+| 42 given tools, learned order | 71.3% | 75.9% | 74.3% |
+| 42 given tools, random order | not run | 76.4% | 74.7% |
+| Given tools, all invention work as extra search | 72.2% | 76.8% | 74.7% |
+| Plus own tools, one generation | 73.8% | 78.5% | 74.7% |
+| Plus own tools, three generations, no reuse | 74.7% | 78.5% | 69.2% |
+| Plus own tools, three generations, recursive | 75.5% | 78.5% | 75.1% |
+| Plus 8 tools written by Claude | 76.4% | 81.0% | 76.4% |
+
+- **Building experiments: no reliable gain.** Own tools minus given tools is +2.5 points [0.0, +6.3] without error (two laws) and +0.8 [-2.1, +4.2] with 0.1% error.
+- **Recursion: no gain without error.** It scored the same as no reuse. With 0.1% error it beat no reuse by 5.9 points, but only because the no-reuse version fell below the given tools: some of its inventions did harm.
+- **Choosing experiments: it depends on the budget.** Within 400 measurements, the learned order beat random by 8.9 points without error and 7.6 with. Within 200 it was not clearly better without error (+5.5 [-2.5, +13.9]) and was **17.7 points worse** with 0.1% error. Given plenty of measurements, random order does as well. These runs do not charge for practice.
+
+Intervals resample laws and are not corrected for multiple comparisons. Code, logs and comparisons are in [`correction/`](correction/); `python3 pair9.py dev3_0.log dev3_0.001.log`, run there, recomputes them. Runs with a 1% error had not finished when this was written.
+
+## Result as first published
 The task is to recover 79 published physics laws from measurements alone. The engine practises on one part of a textbook, never seeing a formula, and is tested on the other part. A law counts only if the whole rebuilt formula matches 100 new points.
 
 1. **The engine learned which experiments to try first.** With at most 200 measurements per law it solved 67.9%, against 49.8% for a random order.
