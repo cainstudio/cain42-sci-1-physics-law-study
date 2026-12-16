@@ -4,6 +4,9 @@ AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED
 
 **Development study, 16 December 2026. The plan was not published beforehand, and no final test on untouched laws has been run.** Internal work by the CAIN-42 program and its AI agents.
 
+## Final test: plan locked, result pending
+The plan for one final test on 58 laws never used in development is in [`final/PLAN.md`](final/PLAN.md). It was published before the run. The result will be added here either way.
+
 ## CORRECTION, 16 December 2026: the gains below are overstated
 **A flaw in the engine held back the given experiments.** When it split a law into a sum, it fitted each piece with a multiplier but no constant, so many sums could not be solved. Some of the experiments the engine "built" were making up for this omission. Claude wrote the flaw, and found it while adding measurement errors. The original figures still reproduce, but they should not be used as evidence of the size of the gain.
 

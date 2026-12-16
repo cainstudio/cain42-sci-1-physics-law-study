@@ -1,0 +1,117 @@
+ODE1.1	kept	(c_0 - x_0 / c_1) / c_2	RC-circuit (charging capacitor)
+ODE2.1	same form as a practice law	c_0 * x_0	Population growth (naive)
+ODE3.1	kept	c_0 * x_0 * (1 - x_0 / c_1)	Population growth with carrying capacity
+ODE4.1	kept	1 / (1 + exp(c_0 - x_0 / c_1)) - 0.5	RC-circuit with non-linear resistor (charging capacitor)
+ODE5.1	kept	c_0 - c_1 * x_0^2	Velocity of a falling object with air resistance
+ODE6.1	kept	c_0 * x_0 - c_1 * x_0^2	Autocatalysis with one fixed abundant chemical
+ODE7.1	kept	c_0 * x_0 * log(c_1 * x_0)	Gompertz law for tumor growth
+ODE8.1	kept	c_0 * x_0 * (1 - x_0 / c_1) * (x_0 / c_2 - 1)	Logistic equation with Allee effect
+ODE9.1	kept	(1 - x_0) * c_0 - x_0 * c_1	Language death model for two languages
+ODE10.1	a power the engine lacks	(1 - x_0) * c_0 * x_0^c_1 - x_0 * (1 - c_0) * (1 - x_0)^c_1	Refined language death model for two languages
+ODE11.1	1 inputs	- x_0^3	Naive critical slowing down (statistical mechanics)
+ODE12.1	same form as an earlier test law	c_0 * x_0 - c_1 * x_0^2	Photons in a laser (simple)
+ODE13.1	kept	c_0 * sin(x_0) * (c_1 * cos(x_0) - 1)	Overdamped bead on a rotating hoop
+ODE14.1	5 inputs	c_0 * x_0 * (1 - x_0 / c_1) - c_3 * x_0^2 / (c_2^2 + x_0^2)	Budworm outbreak model with predation
+ODE15.1	kept	c_0 * x_0 * (1 - x_0 / c_1) - x_0^2 / (1 + x_0^2)	Budworm outbreak with predation (dimensionless)
+ODE16.1	a power the engine lacks	c_0 * x_0 - c_1 * x_0^3 - c_2 * x_0^5	Landau equation (typical time scale tau = 1)
+ODE17.1	kept	c_0 * x_0 * (1 - x_0 / c_1) - c_2	Logistic equation with harvesting/fishing
+ODE18.1	5 inputs	c_0 * x_0 * (1 - x_0 / c_1) - c_2 * x_0 / (c_3 + x_0)	Improved logistic equation with harvesting/fishing
+ODE19.1	kept	x_0 * (1 - x_0) - c_0 * x_0 / (c_1 + x_0)	Improved logistic equation with harvesting/fishing (dimensionless)
+ODE20.1	kept	c_0 - c_1 * x_0 + x_0^2 / (1 + x_0^2)	Autocatalytic gene switching (dimensionless)
+ODE21.1	kept	c_0 - c_1 * x_0 - exp(-x_0)	Dimensionally reduced SIR infection model for dead people (dimensionless)
+ODE22.1	5 inputs	c_0 + c_1 * x_0^5 / (c_2 + x_0^5) - c_3 * x_0	Hysteretic activation of a protein expression (positive feedback, basal promoter expression)
+ODE23.1	kept	c_0 - sin(x_0)	Overdamped pendulum with constant driving torque/fireflies/Josephson junction (dimensionless)
+ODE24.1	1 inputs	x_1	Harmonic oscillator without damping
+ODE24.2	kept	- c_0 * x_0	Harmonic oscillator without damping
+ODE25.1	1 inputs	x_1	Harmonic oscillator with damping
+ODE25.2	kept	- c_0 * x_0 - c_1 * x_1	Harmonic oscillator with damping
+ODE26.1	kept	x_0 * (c_0 - x_0 - c_1 * x_1)	Lotka-Volterra competition model (Strogatz version with sheeps and rabbits)
+ODE26.2	kept	x_1 * (c_2 - x_0 - x_1)	Lotka-Volterra competition model (Strogatz version with sheeps and rabbits)
+ODE27.1	kept	x_0 * (c_0 - c_1 * x_1)	Lotka-Volterra simple (as on Wikipedia)
+ODE27.2	kept	- x_1 * (c_2 - c_3 * x_0)	Lotka-Volterra simple (as on Wikipedia)
+ODE28.1	1 inputs	x_1	Pendulum without friction
+ODE28.2	kept	- c_0 * sin(x_0)	Pendulum without friction
+ODE29.1	same form as a practice law	c_0 * x_0 * x_1	Dipole fixed point
+ODE29.2	kept	x_1^2 - x_0^2	Dipole fixed point
+ODE30.1	kept	x_0 * (x_1 - c_0 * x_0 * x_1)	RNA molecules catalyzing each others replication
+ODE30.2	same form as an earlier test law	x_1 * (x_0 - c_0 * x_0 * x_1)	RNA molecules catalyzing each others replication
+ODE31.1	kept	- c_0 * x_0 * x_1	SIR infection model only for healthy and sick
+ODE31.2	same form as an earlier test law	c_0 * x_0 * x_1 - c_1 * x_1	SIR infection model only for healthy and sick
+ODE32.1	1 inputs	x_1	Damped double well oscillator
+ODE32.2	kept	- c_0 * x_1 + x_0 - x_0^3	Damped double well oscillator
+ODE33.1	kept	- sin(x_1) - c_0 * x_0^2	Glider (dimensionless)
+ODE33.2	kept	x_0 - cos(x_1) / x_0	Glider (dimensionless)
+ODE34.1	1 inputs	x_1	Frictionless bead on a rotating hoop (dimensionless)
+ODE34.2	kept	sin(x_0) * (cos(x_0) - c_0)	Frictionless bead on a rotating hoop (dimensionless)
+ODE35.1	a function the engine lacks	cot(x_1) * cos(x_0)	Rotational dynamics of an object in a shear flow
+ODE35.2	kept	sin(x_0) * (cos(x_1)^2 + c_0 * sin(x_1)^2)	Rotational dynamics of an object in a shear flow
+ODE36.1	1 inputs	x_1	Pendulum with non-linear damping, no driving (dimensionless)
+ODE36.2	kept	- sin(x_0) - x_1 - c_0 * cos(x_0) * x_1	Pendulum with non-linear damping, no driving (dimensionless)
+ODE37.1	1 inputs	x_1	Van der Pol oscillator (standard form)
+ODE37.2	kept	- x_0 - c_0 * (x_0^2 - 1) * x_1	Van der Pol oscillator (standard form)
+ODE38.1	kept	c_0 * (x_1 - x_0^3 / 3 + x_0)	Van der Pol oscillator (simplified form from Strogatz)
+ODE38.2	kept	- x_0 / c_0	Van der Pol oscillator (simplified form from Strogatz)
+ODE39.1	kept	- x_0 + c_0 * x_1 + x_0^2 * x_1	Glycolytic oscillator, e.g., ADP and F6P in yeast (dimensionless)
+ODE39.2	kept	c_1 - c_0 * x_0 - x_0^2 * x_1	Glycolytic oscillator, e.g., ADP and F6P in yeast (dimensionless)
+ODE40.1	1 inputs	x_1	Duffing equation (weakly non-linear oscillation)
+ODE40.2	same form as an earlier test law	- x_0 + c_0 * x_1 * (1 - x_0^2)	Duffing equation (weakly non-linear oscillation)
+ODE41.1	kept	c_0 * (x_1 - x_0) * (c_1 + x_0^2) - x_0	Cell cycle model by Tyson for interaction between protein cdc2 and cyclin (dimensionless)
+ODE41.2	kept	c_2 - x_0	Cell cycle model by Tyson for interaction between protein cdc2 and cyclin (dimensionless)
+ODE42.1	kept	c_0 - x_0 - c_1 * x_0 * x_1 / (1 + x_0^2)	Reduced model for chlorine dioxide-iodine-malonic acid rection (dimensionless)
+ODE42.2	kept	c_2 * x_0 * (1 - x_1 / (1 + x_0^2))	Reduced model for chlorine dioxide-iodine-malonic acid rection (dimensionless)
+ODE43.1	1 inputs	x_1	Driven pendulum with linear damping / Josephson junction (dimensionless)
+ODE43.2	kept	c_0 - sin(x_0) - c_1 * x_1	Driven pendulum with linear damping / Josephson junction (dimensionless)
+ODE44.1	1 inputs	x_1	Driven pendulum with quadratic damping (dimensionless)
+ODE44.2	kept	c_0 - sin(x_0) - c_1 * x_1 * abs(x_1)	Driven pendulum with quadratic damping (dimensionless)
+ODE45.1	kept	c_0 * (1 - x_0) - x_0 * x_1^2	Isothermal autocatalytic reaction model by Gray and Scott 1985 (dimensionless)
+ODE45.2	kept	x_0 * x_1^2 - c_1 * x_1	Isothermal autocatalytic reaction model by Gray and Scott 1985 (dimensionless)
+ODE46.1	kept	c_0 * sin(x_0 - x_1) - sin(x_0)	Interacting bar magnets
+ODE46.2	same form as an earlier test law	c_0 * sin(x_1 - x_0) - sin(x_1)	Interacting bar magnets
+ODE47.1	kept	- x_0 + 1 / (1 + exp(c_0 * x_1 - c_1))	Binocular rivalry model (no oscillations)
+ODE47.2	same form as an earlier test law	- x_1 + 1 / (1 + exp(c_0 * x_0 - c_1))	Binocular rivalry model (no oscillations)
+ODE48.1	kept	c_0 - x_0 - x_0 * x_1 / (1 + c_1 * x_0^2)	Bacterial respiration model for nutrients and oxygen levels
+ODE48.2	kept	c_2 - x_0 * x_1 / (1 + c_1 * x_0^2)	Bacterial respiration model for nutrients and oxygen levels
+ODE49.1	kept	1 - (c_0 + 1) * x_0 + c_1 * x_0^2 * x_1	Brusselator: hypothetical chemical oscillation model (dimensionless)
+ODE49.2	kept	c_0 * x_0 - c_1 * x_0^2 * x_1	Brusselator: hypothetical chemical oscillation model (dimensionless)
+ODE50.1	kept	c_0 - x_0 + x_0^2 * x_1	Chemical oscillator model by Schnackenberg 1979 (dimensionless)
+ODE50.2	same form as an earlier test law	c_1 - x_0^2 * x_1	Chemical oscillator model by Schnackenberg 1979 (dimensionless)
+ODE51.1	kept	c_0 + sin(x_1) * cos(x_0)	Oscillator death model by Ermentrout and Kopell 1990
+ODE51.2	same form as an earlier test law	c_1 + sin(x_1) * cos(x_0)	Oscillator death model by Ermentrout and Kopell 1990
+ODE52.1	kept	c_0 * (x_1 - x_0)	Maxwell-Bloch equations (laser dynamics)
+ODE52.2	same form as an earlier test law	c_1 * (x_0 * x_2 - x_1)	Maxwell-Bloch equations (laser dynamics)
+ODE52.3	5 inputs	c_2 * (c_3 + 1 - x_2 - c_3 * x_0 * x_1)	Maxwell-Bloch equations (laser dynamics)
+ODE53.1	6 inputs	c_0 - c_5 * x_1 * x_0 / (c_9 + x_0) - c_4 * x_0	Model for apoptosis (cell death)
+ODE53.2	9 inputs	c_1 * x_2 * (c_8 + x_1) - c_2 * x_1 / (c_6 + x_1) - c_3 * x_0 * x_1 / (c_7 + x_1)	Model for apoptosis (cell death)
+ODE53.3	9 inputs	- c_1 * x_2 * (c_8 + x_1) + c_2 * x_1 / (c_6 + x_1) + c_3 * x_0 * x_1 / (c_7 + x_1)	Model for apoptosis (cell death)
+ODE54.1	same form as an earlier test law	c_0 * (x_1 - x_0)	Lorenz equations in well-behaved periodic regime
+ODE54.2	kept	c_1 * x_0 - x_1 - x_0 * x_2	Lorenz equations in well-behaved periodic regime
+ODE54.3	kept	x_0 * x_1 - c_2 * x_2	Lorenz equations in well-behaved periodic regime
+ODE55.1	same form as an earlier test law	c_0 * (x_1 - x_0)	Lorenz equations in complex periodic regime
+ODE55.2	same form as an earlier test law	c_1 * x_0 - x_1 - x_0 * x_2	Lorenz equations in complex periodic regime
+ODE55.3	same form as an earlier test law	x_0 * x_1 - c_2 * x_2	Lorenz equations in complex periodic regime
+ODE56.1	same form as an earlier test law	c_0 * (x_1 - x_0)	Lorenz equations standard parameters (chaotic)
+ODE56.2	same form as an earlier test law	c_1 * x_0 - x_1 - x_0 * x_2	Lorenz equations standard parameters (chaotic)
+ODE56.3	same form as an earlier test law	x_0 * x_1 - c_2 * x_2	Lorenz equations standard parameters (chaotic)
+ODE57.1	kept	c_3 * (- x_1 - x_2)	Rössler attractor (stable fixed point)
+ODE57.2	kept	c_3 * (x_0  + c_0 * x_1)	Rössler attractor (stable fixed point)
+ODE57.3	5 inputs	c_3 * (c_1 + x_2 * (x_0 - c_2))	Rössler attractor (stable fixed point)
+ODE58.1	same form as an earlier test law	c_3 * (- x_1 - x_2)	Rössler attractor (periodic)
+ODE58.2	same form as an earlier test law	c_3 * (x_0  + c_0 * x_1)	Rössler attractor (periodic)
+ODE58.3	5 inputs	c_3 * (c_1 + x_2 * (x_0 - c_2))	Rössler attractor (periodic)
+ODE59.1	same form as an earlier test law	c_3 * (- x_1 - x_2)	Rössler attractor (chaotic)
+ODE59.2	same form as an earlier test law	c_3 * (x_0  + c_0 * x_1)	Rössler attractor (chaotic)
+ODE59.3	5 inputs	c_3 * (c_1 + x_2 * (x_0 - c_2))	Rössler attractor (chaotic)
+ODE60.1	5 inputs	x_0 * (x_2 - c_1) - c_3 * x_1	Aizawa attractor (chaotic)
+ODE60.2	5 inputs	c_3 * x_0 + x_1 * (x_2 - c_1)	Aizawa attractor (chaotic)
+ODE60.3	7 inputs	c_2 + c_0 * x_2 - x_2^3 / 3. - (x_0^2 + x_1^2) * (1 + c_4 * x_2) + c_5 * x_2 * x_0^3	Aizawa attractor (chaotic)
+ODE61.1	same form as an earlier test law	c_0 * x_0 - x_1 * x_2	Chen-Lee attractor; system for gyro motion with feedback control of rigid body (chaotic)
+ODE61.2	kept	c_1 * x_1 + x_0 * x_2	Chen-Lee attractor; system for gyro motion with feedback control of rigid body (chaotic)
+ODE61.3	5 inputs	c_2 * x_2 + x_0 * x_1 / c_3	Chen-Lee attractor; system for gyro motion with feedback control of rigid body (chaotic)
+ODE62.1	6 inputs	- x_0 + 1 / (1 + exp(c_0 * x_2 + c_1 * x_1 - c_2))	Binocular rivalry model with adaptation (oscillations)
+ODE62.2	same form as an earlier test law	c_3 * (x_0 - x_1)	Binocular rivalry model with adaptation (oscillations)
+ODE62.3	6 inputs	- x_2 + 1 / (1 + exp(c_0 * x_0 + c_1 * x_3 - c_2))	Binocular rivalry model with adaptation (oscillations)
+ODE62.4	same form as an earlier test law	c_3 * (x_2 - x_3)	Binocular rivalry model with adaptation (oscillations)
+ODE63.1	same form as an earlier test law	- c_1 * x_0 * x_2	SEIR infection model (proportions)
+ODE63.2	5 inputs	c_1 * x_0 * x_2 - c_0 * x_1	SEIR infection model (proportions)
+ODE63.3	same form as an earlier test law	c_0 * x_1 - c_2 * x_2	SEIR infection model (proportions)
+ODE63.4	same form as a practice law	c_2 * x_2	SEIR infection model (proportions)
