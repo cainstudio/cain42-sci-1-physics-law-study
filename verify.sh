@@ -15,4 +15,10 @@ cmp "$T/corrected.log" correction/dev3_0.01.log || { echo "FAIL: corrected run d
 echo "corrected run, 1% error: every line matches"
 (cd correction && python3 pair9.py dev3_0.log dev3_0.001.log dev3_0.01.log) | cmp - correction/pair9.txt || { echo "FAIL: corrected comparisons differ"; exit 1; }
 echo "corrected comparisons match"
+(cd final && python3 analyze.py raw_0.01.txt raw_0.001.txt raw_0.txt) | cmp - final/RESULTS.txt || { echo "FAIL: final results differ"; exit 1; }
+echo "final results recompute exactly"
+g++ -O2 -std=c++17 -o "$T/final" final/sci1.cpp || exit 1
+"$T/final" final 1 300 0.01 101 | grep -P '^T\t' > "$T/final101.txt"
+grep -P '^T\t101\t' final/raw_0.01.txt | cmp - "$T/final101.txt" || { echo "FAIL: final seed 101 differs"; exit 1; }
+echo "final test, seed 101: every answer matches"
 echo "ALL CHECKS PASS"

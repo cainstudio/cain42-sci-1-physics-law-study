@@ -2,10 +2,39 @@
 
 AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED
 
-**Development study, 16 December 2026. The plan was not published beforehand, and no final test on untouched laws has been run.** Internal work by the CAIN-42 program and its AI agents.
+**The final test, first below, followed a plan published beforehand. Everything after it is earlier development work without a published plan, including a correction.** Internal work by the CAIN-42 program and its AI agents.
 
-## Final test: plan locked, result pending
-The plan for one final test on 58 laws never used in development is in [`final/PLAN.md`](final/PLAN.md). It was published before the run. The result will be added here either way.
+## Final test, 16 December 2026: learning what to try first helped, inventing new experiments did not
+The plan was [published before the run](https://github.com/cainstudio/cain42-sci-1-physics-law-study/releases/tag/plan-locked). The test used 58 laws from biology, chemistry, physics and other fields, collected by other researchers and never practised on. Ten seeds, 1% measurement error.
+
+| Planned test | Gain in points [95% interval] | Laws up / down | Holm p | Verdict |
+|---|---|---|---|---|
+| T1: experiments the engine built, against spending the same formula tries on search | **-3.6 [-5.5, -1.9]** | 1 / 17 | 0.0004 | **Not supported. It did worse** |
+| T2: building on its own inventions, against never reusing them | -1.6 [-2.9, -0.2] | 4 / 12 | 0.13 | Not supported |
+| T3: learned order of experiments, against random order, 400 measurements | **+8.8 [+3.8, +14.3]** | 16 / 1 | 0.0045 | **Supported** |
+| T4: the same, but random order also gets its share of the practice measurements | -3.8 [-9.5, +1.0] | 8 / 10 | 0.19 | Not supported |
+
+All four results matched the predictions in the plan.
+
+**What this shows:** after practising on textbook physics, the engine chose better experiments on laws from other fields. With 400 measurements per law it solved 34.7%, against 25.9% for a random order.
+
+**What it does not show:**
+- **The practice did not pay for itself** over 58 laws (T4).
+- **The engine's own inventions did not help.** With 1% error it kept few of them, and the versions with inventions solved slightly less.
+- **Recursive self-improvement was not shown.** The plan required T1 and T2 to pass, and both failed.
+- With 3,000 measurements the learned order led random order by only 2.2 points (42.2% against 40.0%).
+
+| Solved within 3,000 measurements | 1% error (main) | 0.1% error | No error |
+|---|---|---|---|
+| 42 given experiments, learned order | 42.2% | 57.9% | 60.5% |
+| 42 given experiments, random order | 40.0% | 57.4% | 60.2% |
+| Given, plus all the invention work as search | 42.8% | 59.7% | 62.2% |
+| Plus own experiments, recursive | 39.1% | 58.3% | 61.4% |
+| Plus 8 experiments written by Claude | 41.7% | 59.8% | 62.2% |
+
+**Limits:** Claude wrote the experiments, the kit for building new ones and the learning rule. Constants were treated as inputs the engine could set, which real experiments often do not allow. A close approximation can count as solved. The laws are already known. This is an internal study.
+
+Full table: [`final/RESULTS.txt`](final/RESULTS.txt). Plan: [`final/PLAN.md`](final/PLAN.md). How each law was chosen: [`final/laws_decisions.tsv`](final/laws_decisions.tsv). The frozen plan, engine, laws and scoring program were not changed after the run.
 
 ## CORRECTION, 16 December 2026: the gains below are overstated
 **A flaw in the engine held back the given experiments.** When it split a law into a sum, it fitted each piece with a multiplier but no constant, so many sums could not be solved. Some of the experiments the engine "built" were making up for this omission. Claude wrote the flaw, and found it while adding measurement errors. The original figures still reproduce, but they should not be used as evidence of the size of the gain.
@@ -90,10 +119,10 @@ Needs Linux, `g++` and Python 3. No network.
 bash verify.sh
 ```
 
-This checks the file hashes, rebuilds and reruns screens 6 and 8 and the corrected run with 1% error, and compares every line with the published logs. The corrected runs with no error and 0.1% error are not rerun; from the repository folder, use `correction/sci1.cpp` with `dev 3 300 0` or `dev 3 300 0.001`. It takes several minutes. `python3 dev/pair6.py` and `python3 dev/pair8.py` recompute the comparisons.
+This checks the file hashes, rebuilds and reruns screens 6 and 8 and the corrected run with 1% error, and compares every line with the published logs. It also recomputes the final results and reruns the first of the ten final seeds; the other nine are not rerun unless you use the commands in the plan. The corrected runs with no error and 0.1% error are not rerun; from the repository folder, use `correction/sci1.cpp` with `dev 3 300 0` or `dev 3 300 0.001`. It takes several minutes. `python3 dev/pair6.py` and `python3 dev/pair8.py` recompute the comparisons.
 
 ## Next
-Noisy measurements, then one final test with a plan published first, on laws from other sciences that were never used in development.
+The learned order is the part that worked. The open question is whether it repays its practice over more laws. Inventing experiments needs a different method, not a repeat of this one.
 
 ## Sources
-`eq_WassimTenachi.csv` is the AI Feynman equation list as distributed with [PhySO](https://github.com/WassimTenachi/PhySO) (MIT, see `LICENSE-PhySO.txt`). Its formulas agreed with two other public copies.
+The final laws come from [ODEBench](https://github.com/sdascoli/odeformer) (MIT, see `final/src/`). `eq_WassimTenachi.csv` is the AI Feynman equation list as distributed with [PhySO](https://github.com/WassimTenachi/PhySO) (MIT, see `LICENSE-PhySO.txt`). Its formulas agreed with two other public copies.
