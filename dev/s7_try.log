@@ -1,0 +1,122 @@
+seed 1 I -> II+III
+  one generation
+    generation 1: practice solved 25 of 43 before, stuck on 18, kept 1 new tools
+    practice solved at the end 25; 1 own tools; 63426 invention measurements
+  three generations, no reuse of own tools
+    generation 1: practice solved 25 of 43 before, stuck on 18, kept 1 new tools
+    generation 2: practice solved 25 of 43 before, stuck on 18, kept 0 new tools
+    generation 3: practice solved 25 of 43 before, stuck on 18, kept 2 new tools
+    practice solved at the end 26; 3 own tools; 196907 invention measurements
+  three generations, RECURSIVE
+    generation 1: practice solved 25 of 43 before, stuck on 18, kept 1 new tools
+    generation 2: practice solved 25 of 43 before, stuck on 18, kept 0 new tools
+    generation 3: practice solved 25 of 43 before, stuck on 18, kept 1 new tools
+    practice solved at the end 26; 2 own tools; 198382 invention measurements
+      own tool: exp y, then search
+      own tool: sin y, then product
+seed 1 II+III -> I
+  one generation
+    generation 1: practice solved 26 of 36 before, stuck on 10, kept 0 new tools
+    practice solved at the end 26; 0 own tools; 25848 invention measurements
+  three generations, no reuse of own tools
+    generation 1: practice solved 26 of 36 before, stuck on 10, kept 0 new tools
+    generation 2: practice solved 26 of 36 before, stuck on 10, kept 0 new tools
+    generation 3: practice solved 26 of 36 before, stuck on 10, kept 1 new tools
+    practice solved at the end 25; 1 own tools; 78202 invention measurements
+  three generations, RECURSIVE
+    generation 1: practice solved 26 of 36 before, stuck on 10, kept 0 new tools
+    generation 2: practice solved 26 of 36 before, stuck on 10, kept 0 new tools
+    generation 3: practice solved 26 of 36 before, stuck on 10, kept 0 new tools
+    practice solved at the end 26; 0 own tools; 77624 invention measurements
+% of test laws solved (whole law checked) within this many measurements, 79 laws x 1 seeds
+                                      200    400    800   3000
+42 given tools, learned order        64.6   65.8   65.8   65.8
++ random new tools                   64.6   65.8   65.8   65.8
++ own tools, 1 generation            64.6   65.8   65.8   65.8
++ own tools, 3 gens, no reuse        63.3   65.8   65.8   65.8
++ own tools, 3 gens, RECURSIVE       64.6   65.8   65.8   65.8
++ 8 tools written by Claude          64.6   65.8   65.8   65.8
+R	I.10.7	1.000	1.000	1.000	0.000	1.000	0.000
+R	I.12.1	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.12.2	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.12.4	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.12.5	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.13.4	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.14.3	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.14.4	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.15.1	0.000	0.000	0.000	0.000	0.000	0.000
+R	I.15.3t	0.000	0.000	0.000	0.000	0.000	0.000
+R	I.15.3x	0.000	0.000	0.000	0.000	0.000	0.000
+R	I.16.6	0.000	0.000	0.000	0.000	0.000	0.000
+R	I.18.12	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.18.14	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.18.4	0.000	0.000	0.000	0.000	0.000	0.000
+R	I.24.6	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.25.13	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.26.2	0.000	0.000	0.000	0.000	0.000	0.000
+R	I.27.6	0.000	0.000	0.000	0.000	0.000	0.000
+R	I.29.16	0.000	0.000	0.000	0.000	0.000	0.000
+R	I.29.4	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.30.3	0.000	0.000	0.000	0.000	0.000	0.000
+R	I.30.5	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.32.5	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.34.1	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.34.14	0.000	0.000	0.000	0.000	0.000	0.000
+R	I.34.27	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.34.8	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.37.4	0.000	0.000	0.000	0.000	0.000	0.000
+R	I.38.12	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.39.1	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.39.11	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.39.22	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.43.16	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.43.31	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.43.43	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.47.23	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.48.2	0.000	0.000	0.000	0.000	0.000	0.000
+R	I.50.26	0.000	0.000	0.000	0.000	0.000	0.000
+R	I.6.2	0.000	0.000	0.000	0.000	0.000	0.000
+R	I.6.2a	0.000	0.000	0.000	0.000	0.000	0.000
+R	I.6.2b	0.000	0.000	0.000	0.000	0.000	0.000
+R	I.8.14	0.000	0.000	0.000	1.000	0.000	0.000
+R	II.10.9	1.000	1.000	1.000	1.000	1.000	1.000
+R	II.11.27	0.000	0.000	0.000	0.000	0.000	0.000
+R	II.11.28	0.000	0.000	0.000	0.000	0.000	0.000
+R	II.13.17	1.000	1.000	1.000	1.000	1.000	1.000
+R	II.13.23	0.000	0.000	0.000	0.000	0.000	0.000
+R	II.13.34	0.000	0.000	0.000	0.000	0.000	0.000
+R	II.15.4	1.000	1.000	1.000	1.000	1.000	1.000
+R	II.15.5	1.000	1.000	1.000	1.000	1.000	1.000
+R	II.24.17	0.000	0.000	0.000	0.000	0.000	0.000
+R	II.27.16	1.000	1.000	1.000	1.000	1.000	1.000
+R	II.27.18	1.000	1.000	1.000	1.000	1.000	1.000
+R	II.3.24	1.000	1.000	1.000	1.000	1.000	1.000
+R	II.34.11	1.000	1.000	1.000	1.000	1.000	1.000
+R	II.34.2	1.000	1.000	1.000	1.000	1.000	1.000
+R	II.34.29a	1.000	1.000	1.000	1.000	1.000	1.000
+R	II.34.2a	1.000	1.000	1.000	1.000	1.000	1.000
+R	II.37.1	1.000	1.000	1.000	1.000	1.000	1.000
+R	II.38.14	1.000	1.000	1.000	1.000	1.000	1.000
+R	II.38.3	1.000	1.000	1.000	1.000	1.000	1.000
+R	II.4.23	1.000	1.000	1.000	1.000	1.000	1.000
+R	II.6.11	1.000	1.000	1.000	1.000	1.000	1.000
+R	II.6.15b	1.000	1.000	1.000	1.000	1.000	1.000
+R	II.8.31	1.000	1.000	1.000	1.000	1.000	1.000
+R	II.8.7	1.000	1.000	1.000	1.000	1.000	1.000
+R	III.10.19	1.000	1.000	1.000	1.000	1.000	1.000
+R	III.12.43	1.000	1.000	1.000	1.000	1.000	1.000
+R	III.13.18	1.000	1.000	1.000	1.000	1.000	1.000
+R	III.15.12	0.000	0.000	0.000	0.000	0.000	0.000
+R	III.15.14	1.000	1.000	1.000	1.000	1.000	1.000
+R	III.15.27	1.000	1.000	1.000	1.000	1.000	1.000
+R	III.17.37	0.000	0.000	0.000	0.000	0.000	0.000
+R	III.21.20	1.000	1.000	1.000	1.000	1.000	1.000
+R	III.4.32	0.000	0.000	0.000	0.000	0.000	1.000
+R	III.4.33	0.000	0.000	0.000	0.000	0.000	0.000
+R	III.7.38	1.000	1.000	1.000	1.000	1.000	1.000
+R	III.8.54	0.000	0.000	0.000	0.000	0.000	0.000
+END
+
+real	0m13.114s
+user	0m3.866s
+sys	0m0.065s

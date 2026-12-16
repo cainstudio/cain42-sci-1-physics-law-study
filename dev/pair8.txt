@@ -1,0 +1,18 @@
+within 3000 measurements 79 laws
+recursive - given: +4.2 [+0.4,+9.3] points, laws 4 up 0 down, p 0.125
+recursive - random: +4.2 [+0.4,+9.3] points, laws 4 up 0 down, p 0.125
+recursive - one-gen: +1.7 [+0.0,+4.2] points, laws 2 up 0 down, p 0.5
+recursive - no-reuse: +0.8 [+0.0,+2.1] points, laws 2 up 0 down, p 0.5
+recursive - claude: -0.8 [-5.1,+3.4] points, laws 2 up 2 down, p 1
+recursive - all-work: +3.4 [-0.8,+8.4] points, laws 4 up 1 down, p 0.375
+no-reuse - given: +3.4 [+0.4,+7.2] points, laws 4 up 0 down, p 0.125
+no-reuse - random: +3.4 [+0.4,+7.2] points, laws 4 up 0 down, p 0.125
+claude - given: +5.1 [+1.3,+10.1] points, laws 4 up 0 down, p 0.125
+differing laws ['given', 'random', 'one-gen', 'no-reuse', 'recursive', 'claude', 'all-work']
+  I.15.1 [0.0, 0.0, 1.0, 0.667, 1.0, 1.0, 0.0]
+  I.18.4 [0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0]
+  I.27.6 [0.0, 0.0, 0.333, 0.333, 0.333, 0.0, 0.0]
+  I.8.14 [0.0, 0.0, 0.333, 0.667, 1.0, 0.0, 0.0]
+  II.11.27 [0.333, 0.333, 0.333, 0.333, 0.333, 0.333, 1.0]
+  II.13.34 [0.0, 0.0, 0.333, 1.0, 1.0, 1.0, 0.0]
+  III.4.32 [0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0]

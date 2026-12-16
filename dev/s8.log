@@ -1,0 +1,205 @@
+seed 1 I -> II+III
+  one generation
+    generation 1: practice solved 28 of 43 before, stuck on 15, kept 2 new tools
+    practice solved at the end 28; 2 own tools; 113699 invention measurements
+  three generations, no reuse of own tools
+    generation 1: practice solved 28 of 43 before, stuck on 15, kept 2 new tools
+    generation 2: practice solved 28 of 43 before, stuck on 15, kept 4 new tools
+    generation 3: practice solved 30 of 43 before, stuck on 13, kept 0 new tools
+    practice solved at the end 30; 6 own tools; 293963 invention measurements
+  three generations, RECURSIVE
+    generation 1: practice solved 28 of 43 before, stuck on 15, kept 2 new tools
+    generation 2: practice solved 28 of 43 before, stuck on 15, kept 12 new tools
+    generation 3: practice solved 30 of 43 before, stuck on 12, kept 0 new tools
+    practice solved at the end 30; 14 own tools; 308339 invention measurements
+    invention work 21038994 tries = 584416 extra tries per test law
+      own tool: exp y, then search
+      own tool: y*v, then y/v^2, then only u^2/v^2
+      own tool: y*v, then y/v^2, then only u/v
+      own tool: y^2, then y/v^2, then only u/v
+      own tool: y/u, then only u/v
+      own tool: y*u, then y/v^2, then only u^2/v^2
+seed 1 II+III -> I
+  one generation
+    generation 1: practice solved 29 of 36 before, stuck on 7, kept 1 new tools
+    practice solved at the end 30; 1 own tools; 36064 invention measurements
+  three generations, no reuse of own tools
+    generation 1: practice solved 29 of 36 before, stuck on 7, kept 1 new tools
+    generation 2: practice solved 30 of 36 before, stuck on 6, kept 1 new tools
+    generation 3: practice solved 30 of 36 before, stuck on 6, kept 0 new tools
+    practice solved at the end 30; 2 own tools; 95178 invention measurements
+  three generations, RECURSIVE
+    generation 1: practice solved 29 of 36 before, stuck on 7, kept 1 new tools
+    generation 2: practice solved 30 of 36 before, stuck on 6, kept 2 new tools
+    generation 3: practice solved 30 of 36 before, stuck on 6, kept 0 new tools
+    practice solved at the end 30; 3 own tools; 96000 invention measurements
+    invention work 7474895 tries = 173834 extra tries per test law
+      own tool: y-u, then search
+      own tool: exp y, then search
+      own tool: y/u, then only u/v
+seed 2 I -> II+III
+  one generation
+    generation 1: practice solved 29 of 43 before, stuck on 14, kept 1 new tools
+    practice solved at the end 29; 1 own tools; 109583 invention measurements
+  three generations, no reuse of own tools
+    generation 1: practice solved 29 of 43 before, stuck on 14, kept 2 new tools
+    generation 2: practice solved 31 of 43 before, stuck on 11, kept 0 new tools
+    generation 3: practice solved 31 of 43 before, stuck on 11, kept 0 new tools
+    practice solved at the end 31; 2 own tools; 268982 invention measurements
+  three generations, RECURSIVE
+    generation 1: practice solved 29 of 43 before, stuck on 14, kept 1 new tools
+    generation 2: practice solved 29 of 43 before, stuck on 14, kept 4 new tools
+    generation 3: practice solved 31 of 43 before, stuck on 12, kept 1 new tools
+    practice solved at the end 31; 6 own tools; 294288 invention measurements
+    invention work 17240428 tries = 478900 extra tries per test law
+      own tool: y/v^2, then y*v, then only u/v
+      own tool: 1/y, then y*v, then only u/v
+      own tool: y/v, then only u/v
+      own tool: y*v, then only u/v
+      own tool: y/v^2, then only u^2/v^2
+      own tool: y-v, then product
+seed 2 II+III -> I
+  one generation
+    generation 1: practice solved 30 of 36 before, stuck on 6, kept 2 new tools
+    practice solved at the end 31; 2 own tools; 31451 invention measurements
+  three generations, no reuse of own tools
+    generation 1: practice solved 30 of 36 before, stuck on 6, kept 0 new tools
+    generation 2: practice solved 30 of 36 before, stuck on 6, kept 0 new tools
+    generation 3: practice solved 30 of 36 before, stuck on 6, kept 0 new tools
+    practice solved at the end 30; 0 own tools; 94279 invention measurements
+  three generations, RECURSIVE
+    generation 1: practice solved 30 of 36 before, stuck on 6, kept 2 new tools
+    generation 2: practice solved 31 of 36 before, stuck on 5, kept 0 new tools
+    generation 3: practice solved 31 of 36 before, stuck on 5, kept 0 new tools
+    practice solved at the end 31; 2 own tools; 81985 invention measurements
+    invention work 8645984 tries = 201069 extra tries per test law
+      own tool: y-u^2, then search
+      own tool: y/v, then only u/v
+seed 3 I -> II+III
+  one generation
+    generation 1: practice solved 29 of 43 before, stuck on 14, kept 5 new tools
+    practice solved at the end 31; 5 own tools; 114581 invention measurements
+  three generations, no reuse of own tools
+    generation 1: practice solved 29 of 43 before, stuck on 14, kept 1 new tools
+    generation 2: practice solved 30 of 43 before, stuck on 13, kept 1 new tools
+    generation 3: practice solved 30 of 43 before, stuck on 12, kept 1 new tools
+    practice solved at the end 31; 3 own tools; 297320 invention measurements
+  three generations, RECURSIVE
+    generation 1: practice solved 29 of 43 before, stuck on 14, kept 5 new tools
+    generation 2: practice solved 31 of 43 before, stuck on 11, kept 7 new tools
+    generation 3: practice solved 34 of 43 before, stuck on 8, kept 2 new tools
+    practice solved at the end 35; 14 own tools; 254373 invention measurements
+    invention work 16144084 tries = 448446 extra tries per test law
+      own tool: y/u, then only u/v
+      own tool: y/v, then only u^2/v^2
+      own tool: y*u^2, then y/v, then only u^2/v^2
+      own tool: y*v^2, then y/v, then only u^2/v^2
+      own tool: 1/y, then y/v, then only u^2/v^2
+      own tool: y-1, then y*u^2, then y-u, then product
+seed 3 II+III -> I
+  one generation
+    generation 1: practice solved 28 of 36 before, stuck on 8, kept 2 new tools
+    practice solved at the end 29; 2 own tools; 40918 invention measurements
+  three generations, no reuse of own tools
+    generation 1: practice solved 28 of 36 before, stuck on 8, kept 2 new tools
+    generation 2: practice solved 29 of 36 before, stuck on 7, kept 0 new tools
+    generation 3: practice solved 29 of 36 before, stuck on 7, kept 0 new tools
+    practice solved at the end 29; 2 own tools; 111088 invention measurements
+  three generations, RECURSIVE
+    generation 1: practice solved 28 of 36 before, stuck on 8, kept 2 new tools
+    generation 2: practice solved 29 of 36 before, stuck on 7, kept 1 new tools
+    generation 3: practice solved 29 of 36 before, stuck on 7, kept 0 new tools
+    practice solved at the end 29; 3 own tools; 110396 invention measurements
+    invention work 8045381 tries = 187101 extra tries per test law
+      own tool: y-u^2, then search
+      own tool: y/u, then only u^2/v^2
+      own tool: y/v, then only u/v
+% of test laws solved (whole law checked) within this many measurements, 79 laws x 3 seeds
+                                      200    400    800   3000
+42 given tools, learned order        68.4   71.3   71.3   71.3
++ random new tools                   68.4   71.3   71.3   71.3
++ own tools, 1 generation            70.5   73.4   73.8   73.8
++ own tools, 3 gens, no reuse        70.9   74.3   74.7   74.7
++ own tools, 3 gens, RECURSIVE       65.4   74.3   75.5   75.5
++ 8 tools written by Claude          69.6   75.1   76.4   76.4
+given tools + all invention work     69.2   72.2   72.2   72.2
+R	I.10.7	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.12.1	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.12.2	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.12.4	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.12.5	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.13.4	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.14.3	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.14.4	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.15.1	0.000	0.000	1.000	0.667	1.000	1.000	0.000
+R	I.15.3t	0.000	0.000	0.000	0.000	0.000	0.000	0.000
+R	I.15.3x	0.000	0.000	0.000	0.000	0.000	0.000	0.000
+R	I.16.6	0.000	0.000	0.000	0.000	0.000	0.000	0.000
+R	I.18.12	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.18.14	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.18.4	0.000	0.000	0.000	0.000	0.000	1.000	0.000
+R	I.24.6	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.25.13	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.26.2	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.27.6	0.000	0.000	0.333	0.333	0.333	0.000	0.000
+R	I.29.16	0.000	0.000	0.000	0.000	0.000	0.000	0.000
+R	I.29.4	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.30.3	0.000	0.000	0.000	0.000	0.000	0.000	0.000
+R	I.30.5	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.32.5	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.34.1	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.34.14	0.000	0.000	0.000	0.000	0.000	0.000	0.000
+R	I.34.27	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.34.8	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.37.4	0.000	0.000	0.000	0.000	0.000	0.000	0.000
+R	I.38.12	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.39.1	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.39.11	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.39.22	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.43.16	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.43.31	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.43.43	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.47.23	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.48.2	0.000	0.000	0.000	0.000	0.000	0.000	0.000
+R	I.50.26	0.000	0.000	0.000	0.000	0.000	0.000	0.000
+R	I.6.2	0.000	0.000	0.000	0.000	0.000	0.000	0.000
+R	I.6.2a	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	I.6.2b	0.000	0.000	0.000	0.000	0.000	0.000	0.000
+R	I.8.14	0.000	0.000	0.333	0.667	1.000	0.000	0.000
+R	II.10.9	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	II.11.27	0.333	0.333	0.333	0.333	0.333	0.333	1.000
+R	II.11.28	0.000	0.000	0.000	0.000	0.000	0.000	0.000
+R	II.13.17	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	II.13.23	0.667	0.667	0.667	0.667	0.667	0.667	0.667
+R	II.13.34	0.000	0.000	0.333	1.000	1.000	1.000	0.000
+R	II.15.4	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	II.15.5	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	II.24.17	0.000	0.000	0.000	0.000	0.000	0.000	0.000
+R	II.27.16	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	II.27.18	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	II.3.24	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	II.34.11	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	II.34.2	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	II.34.29a	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	II.34.2a	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	II.37.1	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	II.38.14	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	II.38.3	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	II.4.23	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	II.6.11	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	II.6.15b	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	II.8.31	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	II.8.7	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	III.10.19	0.333	0.333	0.333	0.333	0.333	0.333	0.333
+R	III.12.43	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	III.13.18	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	III.15.12	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	III.15.14	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	III.15.27	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	III.17.37	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	III.21.20	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	III.4.32	0.000	0.000	0.000	0.000	0.000	1.000	0.000
+R	III.4.33	0.000	0.000	0.000	0.000	0.000	0.000	0.000
+R	III.7.38	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+R	III.8.54	0.000	0.000	0.000	0.000	0.000	0.000	0.000
+END
